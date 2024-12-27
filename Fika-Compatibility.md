@@ -1,3 +1,5 @@
+- Install is the exact same for Fika and non-Fika SPT installs.
+
 - The mod must be installed on ALL clients, including dedicated clients.
 
 - The host's item data profile will be used.
