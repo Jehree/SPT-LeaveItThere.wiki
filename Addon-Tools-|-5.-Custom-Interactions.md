@@ -1,4 +1,6 @@
 # Custom Interactions
+Class name: `CustomInteractions`
+
 ### Custom Interactions are largely explained by their code documentation and the examples below:
 
 [Code Documentation](https://github.com/Jehree/SPT-LeaveItThere/blob/7322badf9d87a9c2a3a0a1d0c4c53bac6d17ea83/LeaveItThere-Core/Common/CustomInteraction.cs#L10)
