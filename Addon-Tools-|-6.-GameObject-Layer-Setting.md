@@ -1,4 +1,6 @@
 # Collision / Layer Setting
+[Leave It There's code that implements this feature](https://github.com/Jehree/SPT-LeaveItThere/blob/7322badf9d87a9c2a3a0a1d0c4c53bac6d17ea83/LeaveItThere-Core/Components/FakeItem.cs#L144)
+
 By default, the collision settings for a placed item are as follows:
 
 If collision is disabled, the root object is on the `Interactive` layer, and all of it's descendant objects are on the `Loot` layer.
