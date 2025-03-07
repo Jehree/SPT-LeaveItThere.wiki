@@ -5,5 +5,5 @@ Addon flags are a set of a few settings you can set on a `FakeItem` to tweak how
 
 Set them inside a `OnFakeItemInitialized` event subscription:
 ```
-fakeItem.Flags.MoveModeDisabled = true
+fakeItem.Flags.MoveModeDisabled = true;
 ```
