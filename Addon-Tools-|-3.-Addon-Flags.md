@@ -3,4 +3,7 @@
 
 Addon flags are a set of a few settings you can set on a `FakeItem` to tweak how Leave It There treats them. Code documentation is mostly self explanatory.
 
-Set them inside a `OnFakeItemInitialized` event subscription.
+Set them inside a `OnFakeItemInitialized` event subscription:
+```
+fakeItem.Flags.MoveModeDisabled = true
+```
