@@ -9,7 +9,7 @@ See [code documentation for `GetAddonDataOrNull` and `PutAddonData`](https://git
 Use this to save states, such as whether a lamp is switched on or off, directly to the LeaveItThere-ItemData json files so that when you re-enter a raid, it is there and available for you to implement persistence.
 
 ### Global Addon Data
-Same as local Addon Data on a `FakeItem`, accept it is globally accessible instead of being associated with an item. [Code documentation](https://github.com/Jehree/SPT-LeaveItThere/blob/7322badf9d87a9c2a3a0a1d0c4c53bac6d17ea83/LeaveItThere-Core/Components/LITSession.cs#L229).
+Same as local Addon Data on a `FakeItem`, except it is globally accessible instead of being associated with an item. [Code documentation](https://github.com/Jehree/SPT-LeaveItThere/blob/7322badf9d87a9c2a3a0a1d0c4c53bac6d17ea83/LeaveItThere-Core/Components/LITSession.cs#L229).
 
 ```C#
 LITSession.Instance.PutGlobalAddonData
