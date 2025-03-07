@@ -5,6 +5,8 @@ Fika ships with great tools to send and respond to custom packets, but implement
 Leave It There's Packet Tools do all of that for you, allowing you to send and respond to simple packets without needing to go through the setup, and will not break if Fika is not installed.
 
 ### How to do it
+Class name: `LITPacketTools`
+
 [Code Documentation](https://github.com/Jehree/SPT-LeaveItThere/blob/main/LeaveItThere-Core/Addon/LITPacketRegistration.cs)
 
 [Home Comforts SpaceHeater state packet example](https://github.com/Jehree/SPT-HomeComforts/blob/99bc93ce2c5110890022ec0ecbec5f0e5423cbb3/HomeComforts-Core/Items/SpaceHeater/SpaceHeater.cs#L108)
