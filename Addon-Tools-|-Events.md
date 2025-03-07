@@ -20,5 +20,8 @@ If you only need to do something once when an item is placed, or once when an it
 ### [OnLastPlacedItemSpawned](https://github.com/Jehree/SPT-LeaveItThere/blob/8770b7cd4006fb6334266b48bc304319126ef454/LeaveItThere-Core/Addon/LITStaticEvents.cs#L51)
 Item spawning should always be done by the time `GameWorld.OnGameStarted` runs, but if you need to run code before then, you can use this event. This is [used by Home Comforts to teleport the player](https://github.com/Jehree/SPT-HomeComforts/blob/99bc93ce2c5110890022ec0ecbec5f0e5423cbb3/HomeComforts-Core/Items/Safehouse/SafehouseSession.cs#L113) to a safehouse, for example, because I wanted that to be done before the raid countdown finishes.
 
+### Non Static Events
+`FakeItem` has [`OnSpawned` and `OnPlacedStateChanged`](https://github.com/Jehree/SPT-LeaveItThere/blob/3e231d758ee9822c0f9cdd8cd78e4c4f012d6a0f/LeaveItThere-Core/Components/FakeItem.cs#L38) events that are non static. They can be subscribed to in `OnFakeItemInitialized` if you'd like a local event subscription that is only invoked on a specific item, rather than for any `FakeItem`.
+
 ### The Rest
 ...should be explained well enough by their documentation in the code!
