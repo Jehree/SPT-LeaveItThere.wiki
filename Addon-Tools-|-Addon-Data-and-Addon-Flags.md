@@ -1,0 +1,4 @@
+# Addon Data
+The Addon Data tool allows you to store additional information about an item to the `user/profiles/LeaveItThere-ItemData` files. This lets you handle persistent states between raid loads without needing to save the data somewhere yourself.
+
+**NOTE:** These tools are likely to be updated in the future. Currently if you are using Fika, only the host's Addon Data is actually saved to the server files at the end of the raid. Auto syncing of Addon Data could come in the future, but for now if you need it to sync across all clients when using Fika, you'll have to use packets and do it manually. See the [Packet Tools](https://github.com/Jehree/SPT-LeaveItThere/wiki/Addon-Tools-%7C-Packet-Tools) as well as how [HomeComforts does it](https://github.com/Jehree/SPT-HomeComforts/blob/99bc93ce2c5110890022ec0ecbec5f0e5423cbb3/HomeComforts-Core/Items/SpaceHeater/SpaceHeater.cs#L128).
