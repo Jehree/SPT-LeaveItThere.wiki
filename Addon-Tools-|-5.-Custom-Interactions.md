@@ -1,5 +1,5 @@
 # Custom Interactions
-Class name: `CustomInteractions`
+Class name: `CustomInteraction`
 
 ### Custom Interactions are largely explained by their code documentation and the examples below:
 
