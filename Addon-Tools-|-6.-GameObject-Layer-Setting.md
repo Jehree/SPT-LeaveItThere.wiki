@@ -20,6 +20,9 @@ More considerations:
 * They are case sensitive.
 * They will _only_ work on descendant objects (children, grandchildren, etc.), not the root object.
 
+### "LITRemoveRootCollider" snippet added in Leave It There 1.6.0
+Add "LITRemoveRootCollider" to the root game object name to have it's root collider removed without needing an addon plugin that does what is explained below.
+
 ### Addon Flag that is useful alongside this feature: `RemoveRootCollider`
 By default, Tarkov adds a generously sized `Interactive` layer collider to the root game object of loot items to facilitate interaction. In most cases, this is desired, but in cases of more complex geometry (like shelves), it may be necessary to set the `Interactive` collider manually.
 
