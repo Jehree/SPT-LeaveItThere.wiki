@@ -9,7 +9,7 @@ Class name: `LITPacketTools`
 
 [Code Documentation](https://github.com/Jehree/SPT-LeaveItThere/blob/main/LeaveItThere-Core/Addon/LITPacketRegistration.cs)
 
-[Home Comforts SpaceHeater state packet example](https://github.com/Jehree/SPT-HomeComforts/blob/99bc93ce2c5110890022ec0ecbec5f0e5423cbb3/HomeComforts-Core/Items/SpaceHeater/SpaceHeater.cs#L108)
+[Home Comforts SpaceHeater state packet example](https://github.com/Jehree/SPT-HomeComforts/blob/99bc93ce2c5110890022ec0ecbec5f0e5423cbb3/HomeComforts-Core/Items/SpaceHeater/SpaceHeater.cs#L134)
 
 [Where the SpaceHeater state packet is sent](https://github.com/Jehree/SPT-HomeComforts/blob/99bc93ce2c5110890022ec0ecbec5f0e5423cbb3/HomeComforts-Core/Items/SpaceHeater/SpaceHeater.cs#L128)
 
